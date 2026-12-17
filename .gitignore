@@ -285,6 +285,13 @@ FakesAssemblies/
 .ntvs_analysis.dat
 node_modules/
 
+# Next.js build output and local environment files
+.next/
+out/
+.vercel/
+.env*
+!.env.example
+
 # Visual Studio 6 build log
 *.plg
 
